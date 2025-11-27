@@ -144,6 +144,7 @@ Nếu được hỏi loại bảng phân vùng, hạy chọn **gpt**.
 
 ### Gọi ý bố cục phân vùng
 | Tên (Name) | Phân vùng (Partition) | Dung lượng (Space) | Loại (Type) |
+|------------|-----------------------|--------------------|-------------|
 | Phân vùng EFI | nvme0n1p1, sda1,... | 512M | EFI System |
 | Phân vùng Swap | nvme0n1p2, sda2,... | 4-8G | Linux Swap |
 | Phân vùng chính | nvme0n1p3, sda3,... | Phần còn lại | Linux Filesystem |
