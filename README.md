@@ -274,6 +274,8 @@ vim /etc/locale.gen
 en_US.UTF-8
 ```
 
+Lưu và thoát (giải thích ở cuối bước 9.5)
+
 3. Tạo locale:
 
 ```bash
@@ -312,6 +314,8 @@ vim /etc/hosts
 ```text
 127.0.1.1<TAB>tên-thiết-bị.localdomain<TAB>tên-thiết-bị
 ```
+
+Lưu và thoát
 
 ### 9.7 Đặt mật khẩu hệ thống
 
@@ -365,6 +369,8 @@ tên-người-dùng ALL=(ALL) ALL
 ```text
 %wheel ALL=(ALL:ALL) ALL
 ```
+
+Lưu và thoát
 
 
 ## Bước 11: Cài đặt bootloader (GRUB)
@@ -435,7 +441,9 @@ sudo nmtui
 sudo pacman -Syu
 ```
 
-### Chúc mừng! 🎉
+# Chúc mừng! 🎉
 
 Bạn đã thành công cài đặt một hệ thống **Arch Linux tối thiểu nhất**!
 Đây chỉ là hệ thống cơ bản. Mình sẽ tạo thêm các hướng dẫn về cách xây dựng một hệ thống **Arch Linux hoàn chỉnh**, đầy đủ chức năng, và sẽ để link tới các hướng dẫn đó khi có sẵn.
+Tài liệu và công cụ mình để tại Discord: [Lều Tuyết](https://discord.gg/mjd6Je4AzA)
+
